@@ -1,0 +1,177 @@
+body{
+    background-image:url("https://th.bing.com/th/id/R.9d0f5009708b1c92adb022c647b89913?rik=HQkRqATYUnRjxA&riu=http%3a%2f%2fwww.pixelstalk.net%2fwp-content%2fuploads%2f2016%2f05%2fReally-Cool-Wallpapers-HD.jpg&ehk=OsyVSgK1C9ut0uhXVID7t7tH0tm6TuyBXbd%2fdwfkgmo%3d&risl=&pid=ImgRaw&r=0");
+    font-family: 'Calibri';
+    background-size: 100%;
+    margin: 0px;
+}
+.reg-form{
+    background-image:url("https://th.bing.com/th/id/R.9d0f5009708b1c92adb022c647b89913?rik=HQkRqATYUnRjxA&riu=http%3a%2f%2fwww.pixelstalk.net%2fwp-content%2fuploads%2f2016%2f05%2fReally-Cool-Wallpapers-HD.jpg&ehk=OsyVSgK1C9ut0uhXVID7t7tH0tm6TuyBXbd%2fdwfkgmo%3d&risl=&pid=ImgRaw&r=0");
+    background-size:150%; 
+    background-position: center;
+        width: 25%;
+        padding: 2em;
+        margin: 1em auto;
+        box-shadow: 2px 2px 5px 2px  #ffffff;
+}
+input{
+    width: 95%;
+    margin: .8em auto;
+    margin-top: 0em;
+    padding: .5em .2em;
+}
+label{
+    font-size: .8em;
+    color: #000000;
+}
+input[type='submit']{
+    width: 97.7%;
+    background-color: #ee6666;
+    color: #fffefe;
+    outline: none;
+    border: none;
+    padding: .8em .2em;
+    border-radius: 2px;
+}    
+input[type='submit']:hover{
+    background-color: #aa4444;
+    color: #fffefe;
+}
+.nav{
+   background-image: linear-gradient(45deg,blue,aqua);
+   margin: 20px;
+   box-shadow: 2px 2px 5px 0px black;   
+   display: flex;
+   flex-direction: row;
+   align-items: center;
+   border-radius: 20px;
+   max-height: 50px;
+}
+.nav-right{
+    display: block;
+    width: 20%;
+    margin-left: auto;
+}
+.nav-left{
+    display: inline-block;
+    width: 70%;
+    margin-right: auto;
+    text-align: left;
+}
+.nav-left ul{
+   list-style-type: none;
+   margin: 0px;
+}
+.nav-left li{
+    display: inline-block;
+    padding: 1em;
+}
+.nav-left li:hover{
+    background-color: #bbffff; 
+}
+.logo{
+    background-image: url('download.png');
+    background-size: 40px 40px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.nav-right ul{
+    list-style-type: none;
+}
+.nav-right li{
+   display: inline-block;
+   padding:1em;
+}
+a{
+    text-decoration: none;
+    color: red;
+}
+.title{
+    text-align: center;
+    color: #000000;
+    fontsize: 1em;
+}
+.alert  {
+    text-align: center;
+    color: #ee6666;
+    fontsize: 1em;
+}
+.container{
+    position: relative;
+    margin: 1em auto;
+    min-heigt: 40vh;
+    min-width: 50vh;
+    width: 80%;
+    background-color: #bbffff;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.banner{
+    width: 98%;
+    background-image: url('chan.jpg');
+    background-size: cover;
+    border-radius: 50px;
+    background-position: center;
+    height: 30vh;
+}
+#banner-propic{
+    background-image: url('download.png');
+    background-size: cover;
+    background-position: center;
+    border-radius: 50%;
+    width: 20vh;
+    height: 20vh;
+    position: absolute;
+    top: 10vh;
+    left: 10vh;
+    box-shadow: 2px 2px 5px 2px #11666677;
+}
+#banner-name{
+    position: absolute;
+    top: 25vh;
+    left: 32vh;
+    font-size: 2em;
+    color: white;
+}
+.post-container{
+    overflow: hidden;
+    width: 50%;
+    margin: auto;
+    margin-top: 10vh;
+}
+#post-area{
+    width: 100%;
+    resize: none;
+    box-sizing: border-box;
+    border-radius: 50px;
+    padding: 1em 1em;
+}
+#post-btn{
+    margin: 1em auto;
+    width: 100%;
+}
+.post{
+    width: 100%;
+    border: solid .5px;
+    border-color: #337777;
+    border-radius: 15px;
+    margin: .2em auto;
+    box-sizing: border-box;
+    padding: .5em;
+    border-radius: 5px;
+    color: #337777;
+}
+.post-content{
+    margin-left: 2em;
+    margin-top: 1em;
+}
+.timeline-container{
+    position: relative;
+    margin: 3em auto;
+    min-height: 50vh;
+    min-width: 70vh;
+    width:60%;
+    background-color: #bbffff;
+    border-radius: 15px;
+    overflow: hidden;
+    
+}
